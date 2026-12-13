@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this private software candidate and record the exact source revision used. Code: Apache-2.0; included project-owned benchmark data and docs: CC BY 4.0. See LICENSING.md for scope."
+type: software
+title: "MIMAC-2026 Benchmark Testbed"
+authors:
+  - name: "SemiconFab.org"
+version: "1.0.0"
+abstract: "Synthetic 300 mm wafer-fab simulation benchmark and Gymnasium-compatible API for T1 dispatching experiments."
+keywords:
+  - "wafer fabrication"
+  - "scheduling"
+  - "discrete-event simulation"
+license:
+  - Apache-2.0
+  - CC-BY-4.0

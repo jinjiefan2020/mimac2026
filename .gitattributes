@@ -1,0 +1,4 @@
+mimac2026/_engine/*.py -text
+mimac2026/data/fab_config.json -text
+data/*.json -text
+results/formal-t1/* -text

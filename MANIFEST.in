@@ -1,0 +1,6 @@
+include run_benchmark.py replay-lock.json replay-requirements.txt
+include CHANGELOG.md CITATION.cff CONTRIBUTING.md
+recursive-include mimac2026/data *.json
+include results/formal-t1/metrics.csv results/formal-t1/validation.json
+recursive-include docs *.md
+recursive-include tests *.py

@@ -1,0 +1,43 @@
+name: Private packaging checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[test]'
+      - run: python -m pytest -q
+  verify-distributions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14.6"
+      - run: python -m pip install build
+      - run: python -m build
+      - name: Verify clean installation and formal replay
+        run: |
+          set -eu
+          root="$PWD"
+          for file in "$root"/dist/*.whl "$root"/dist/*.tar.gz; do
+            dest="$(mktemp -d)"
+            python -m venv "$dest/env"
+            "$dest/env/bin/python" -m pip install -c "$root/replay-requirements.txt" "$file"
+            (
+              cd "$dest"
+              env/bin/python -I -c 'from mimac2026.gym_api import FabEnv; e = FabEnv(); e.reset(seed=42); e.step(0)'
+              env/bin/mimac-benchmark --replications 1 --warmup-days 1 --run-days 7 --output-dir quick
+              env/bin/mimac-benchmark --replications 30 --warmup-days 60 --run-days 365 --replication-data "$root/results/formal-t1/validation.json" --output-dir replay
+              cmp replay/validation.json "$root/results/formal-t1/validation.json"
+              cmp replay/metrics.csv "$root/results/formal-t1/metrics.csv"
+            )
+          done

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mimac2026"
+authors = [{name = "SemiconFab.org"}]
+version = "1.0.0"
+description = "MIMAC-2026: 300mm Wafer Fab Simulation Benchmark & Gym API"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["simpy>=4.0.0", "numpy>=1.22.0"]
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSES/CC-BY-4.0.txt", "NOTICE", "LICENSING.md", "THIRD-PARTY-NOTICES.md"]
+# Wheel: code + packaged synthetic configuration; sdist additionally contains docs and formal results.
+
+[project.optional-dependencies]
+test = ["pytest>=7.0.0"]
+
+[project.urls]
+Homepage = "https://semiconfab.org/benchmark"
+Upstream = "https://github.com/jinjiefan2020/SemiconFab/tree/e9f7102f8a57be5042198f3e976e4259575a2187/benchmark/simulator"
+
+[project.scripts]
+mimac-benchmark = "mimac2026.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mimac2026", "mimac2026._engine", "mimac2026.data"]
+namespaces = true
+
+[tool.setuptools.package-data]
+mimac2026 = ["data/*.json"]
