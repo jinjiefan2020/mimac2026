@@ -1,4 +1,4 @@
-# SemiconFab.org · File-level licensing for this private candidate
+# SemiconFab.org · MIMAC-2026 file-level licensing
 
 The aggregate distribution expression is **Apache-2.0 AND CC-BY-4.0**.
 It describes multiple components, not a choice of license for every file.
@@ -15,7 +15,7 @@ source distribution adds benchmark documentation and formal results.
 The supplemental routes table is provided in the source checkout/ZIP, not
 the wheel or source distribution. Only the files explicitly identified as
 project-owned benchmark data/text above are designated CC BY 4.0 here;
-no catalog, price, survey, third-party reference source or private submission
+no catalog, price, survey, third-party reference source or confidential submission
 is included in that designation.
 
 Attribution: SemiconFab.org, **MIMAC-2026 Benchmark Testbed**, SPEC v1.0,
@@ -23,8 +23,6 @@ Attribution: SemiconFab.org, **MIMAC-2026 Benchmark Testbed**, SPEC v1.0,
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Identify the
 file and indicate any changes. Preserve attribution and prior notices.
 The specification attribution and references and the deviations-report link
-were corrected in this candidate; the engine, configuration, supplemental
+were corrected in version 1.0.0; the engine, configuration, supplemental
 routes and formal records retain their upstream bytes. Existing grants are
 not withdrawn. See THIRD-PARTY-NOTICES.md for separately installed components.
-
-This is a private review snapshot. No public repository or release is claimed.

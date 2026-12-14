@@ -1,8 +1,8 @@
-# MIMAC-2026 · SemiconFab.org | Private candidate
+# MIMAC-2026 · SemiconFab.org
 
 Synthetic 300 mm wafer-fab dispatching benchmark and Gymnasium-compatible
 Python API. The [SemiconFab.org teaching site](https://semiconfab.org/benchmark)
-is the visualization front end. **Not published.** Read [licensing notes](LICENSING.md).
+is the visualization front end. Read [licensing notes](LICENSING.md).
 
 Version 1.0.0 implements T1 dispatching for [SPEC v1.0](docs/SPEC-v1.0.md);
 T2 and T3 are not implemented. No Gymnasium dependency is needed.
@@ -54,13 +54,14 @@ required batch recipes). The table does not override the engine's routing; use
 _--config_ for that. Without --routes, --check-routes looks only in the source tree.
 See replay-lock.json, [deviations](docs/DEVIATIONS.md), [route appendix](docs/ROUTES-APPENDIX.md)
 and the synthetic route supplement `data/routes.json` in the source ZIP. Run _python -m pytest_ from the checkout.
+
 ## Citation, licensing and contributions
 
 Cite **SemiconFab.org, MIMAC-2026 Benchmark Testbed, version 1.0.0**.
 See [CITATION.cff](CITATION.cff) and cite the actual commit used, SPEC,
-engine hashes, seeds, warmup and evaluation length. This is not a public release.
+engine hashes, seeds, warmup and evaluation length.
 
-The private packaging map is **Apache-2.0 AND CC-BY-4.0**: Apache-2.0
+The distribution license expression is **Apache-2.0 AND CC-BY-4.0**: Apache-2.0
 for the software; CC BY 4.0 for project-owned benchmark text, synthetic
 configuration and routes, and the two formal T1 result files. Each component
 has its own terms. No third-party sources or trademarks are relicensed.

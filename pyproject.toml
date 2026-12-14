@@ -18,6 +18,7 @@ license-files = ["LICENSE", "LICENSES/CC-BY-4.0.txt", "NOTICE", "LICENSING.md", 
 test = ["pytest>=7.0.0"]
 
 [project.urls]
+Repository = "https://github.com/jinjiefan2020/mimac2026"
 Homepage = "https://semiconfab.org/benchmark"
 Upstream = "https://github.com/jinjiefan2020/SemiconFab/tree/e9f7102f8a57be5042198f3e976e4259575a2187/benchmark/simulator"
 

@@ -19,11 +19,11 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-SemiconFab Benchmarking Consortium, SemiconFab Consortium and SemiconFab
-Working Group are historical project names for SemiconFab.org, not separate
-current authors. The original upstream notice above is retained verbatim.
+SemiconFab Benchmarking Consortium and SemiconFab Working Group are
+historical names for SemiconFab.org, not separate current authors.
+The original upstream notice above is retained verbatim.
 
-Private candidate: extracted the frozen engine and formal results, added
+Version 1.0.0: extracted the frozen engine and formal results, added
 packaging and CLI adapters, separated historical experiments, and updated
 the documentation, citation and contribution guidance. No changes to the
 seven engine modules, configuration bytes or formal reference results.

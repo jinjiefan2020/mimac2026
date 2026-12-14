@@ -1,7 +1,7 @@
 # Contributing to MIMAC-2026
 
-SemiconFab.org maintains this benchmark. This is an internal candidate;
-it does not announce a release or open an external submission channel.
+SemiconFab.org maintains this benchmark. These guidelines cover the simulator,
+its synthetic data and its documentation, not the teaching website.
 
 ## Rights and sign-off
 
@@ -9,7 +9,7 @@ Check [the license map](LICENSING.md) before contributing. Only contribute
 material you can provide under the applicable outbound terms. The applicable incoming license matches the target component. If terms are
 unclear, stop and ask the maintainers before sharing a patch. Include source,
 authorship, attribution and license evidence for third-party material. Do not
-include private fab records, proprietary datasets, credentials or vendor files.
+include confidential fab records, proprietary datasets, credentials or vendor files.
 
 Read the [Developer Certificate of Origin 1.1](https://developercertificate.org/).
 For each contribution you are entitled to sign, use `git commit -s` with your
