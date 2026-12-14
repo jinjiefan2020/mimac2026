@@ -1,5 +1,7 @@
 # MIMAC-2026 · SemiconFab.org
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25171171.svg)](https://doi.org/10.5281/zenodo.25171171)
+
 Synthetic 300 mm wafer-fab dispatching benchmark and Gymnasium-compatible
 Python API. The [SemiconFab.org teaching site](https://semiconfab.org/benchmark)
 is the visualization front end. Read [licensing notes](LICENSING.md).
