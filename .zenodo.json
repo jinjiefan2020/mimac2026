@@ -1,0 +1,12 @@
+{
+  "title": "MIMAC-2026 Benchmark Testbed",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "SemiconFab.org"
+    }
+  ],
+  "version": "1.0.1",
+  "license": "other-open",
+  "description": "<p>MIMAC-2026 is a synthetic 300 mm wafer-fab simulation benchmark with a Gymnasium-compatible API for T1 dispatching experiments. Version 1.0.1 updates documentation and archival metadata only. Simulation behavior is unchanged. All seven engine files and both formal T1 result files are byte-for-byte identical to v1.0.0.</p><p>Zenodo’s Other (Open) category describes a collection with separate licenses. It is not a blanket license.</p><ul><li>Apache-2.0 covers the project’s simulator software, including the engine, Python adapters, CLI, tests, workflow and build/configuration scripts.</li><li>CC BY 4.0 covers only the project-owned benchmark text in docs/, synthetic routes in data/routes.json, synthetic configuration in mimac2026/data/fab_config.json and formal T1 results in results/formal-t1/validation.json and results/formal-t1/metrics.csv.</li></ul><p>No rights are granted over commercial data or third-party material. Original terms and notices remain in force. See <a href=\"https://github.com/jinjiefan2020/mimac2026/blob/v1.0.1/LICENSING.md\">file-level licensing and attribution for v1.0.1</a>.</p>"
+}

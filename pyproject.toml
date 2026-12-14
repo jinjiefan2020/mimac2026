@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mimac2026"
 authors = [{name = "SemiconFab.org"}]
-version = "1.0.0"
+version = "1.0.1"
 description = "MIMAC-2026: 300mm Wafer Fab Simulation Benchmark & Gym API"
 readme = "README.md"
 requires-python = ">=3.9"

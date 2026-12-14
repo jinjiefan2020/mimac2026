@@ -4,13 +4,13 @@ Synthetic 300 mm wafer-fab dispatching benchmark and Gymnasium-compatible
 Python API. The [SemiconFab.org teaching site](https://semiconfab.org/benchmark)
 is the visualization front end. Read [licensing notes](LICENSING.md).
 
-Version 1.0.0 implements T1 dispatching for [SPEC v1.0](docs/SPEC-v1.0.md);
+Version 1.0.1 implements T1 dispatching for [SPEC v1.0](docs/SPEC-v1.0.md);
 T2 and T3 are not implemented. No Gymnasium dependency is needed.
 
 ## Installation and first run
 
 Python 3.9 or later. Install with _pip install ._ from this folder, or
-install the built wheel using _pip install /path/to/mimac2026-1.0.0-py3-none-any.whl_.
+install the built wheel using _pip install /path/to/mimac2026-1.0.1-py3-none-any.whl_.
 Run from a fresh writable working directory (outside this checkout):
 
     mimac-benchmark --replications 1 --warmup-days 1 --run-days 7 --output-dir quick
@@ -57,7 +57,7 @@ and the synthetic route supplement `data/routes.json` in the source ZIP. Run _py
 
 ## Citation, licensing and contributions
 
-Cite **SemiconFab.org, MIMAC-2026 Benchmark Testbed, version 1.0.0**.
+Cite **SemiconFab.org, MIMAC-2026 Benchmark Testbed, version 1.0.1**.
 See [CITATION.cff](CITATION.cff) and cite the actual commit used, SPEC,
 engine hashes, seeds, warmup and evaluation length.
 

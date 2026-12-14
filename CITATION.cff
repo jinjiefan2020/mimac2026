@@ -4,7 +4,8 @@ type: software
 title: "MIMAC-2026 Benchmark Testbed"
 authors:
   - name: "SemiconFab.org"
-version: "1.0.0"
+version: "1.0.1"
+date-released: 2026-12-14
 repository-code: "https://github.com/jinjiefan2020/mimac2026"
 abstract: "Synthetic 300 mm wafer-fab simulation benchmark and Gymnasium-compatible API for T1 dispatching experiments."
 keywords:

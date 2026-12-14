@@ -22,7 +22,10 @@ def test_guard_reference_archive(tmp_path):
 def test_citation_and_contribution_scope():
     citation = (ROOT / "CITATION.cff").read_text()
     assert 'name: "SemiconFab.org"' in citation
-    assert 'version: "1.0.0"' in citation
+    from mimac2026 import __version__
+    assert f'version: "{__version__}"' in citation
+    assert f'version = "{__version__}"' in (ROOT / "pyproject.toml").read_text()
+    assert "date-released:" in citation
     assert "Signed-off-by" in (ROOT / "CONTRIBUTING.md").read_text()
     assert all(key in citation for key in ("Apache-2.0", "CC-BY-4.0"))
     for f in ("README.md", "LICENSING.md", "pyproject.toml"):
